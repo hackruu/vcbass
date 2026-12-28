@@ -51,7 +51,7 @@ route alive on a timer.
 
 ## Web interface
 
-Open http://<capsule-ip>:9141/ in any LAN browser — EQ sliders and volume only,
+Open `http://<capsule-ip>:9141/` in any LAN browser — EQ sliders and volume only,
 no external dependencies.
 
 ## Build
